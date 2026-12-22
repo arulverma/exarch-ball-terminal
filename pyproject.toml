@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "exarch-ball-terminal"
+version = "0.1.0"
+description = "A terminal survival game inspired by the Exarch ball phase."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "All rights reserved" }
+authors = [
+  { name = "Arul H. Verma" },
+]
+dependencies = []
+
+[project.scripts]
+exarch-ball = "exarch_ball.app:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+exarch_ball = ["assets/*.mp3"]
